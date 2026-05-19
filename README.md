@@ -19,8 +19,6 @@
 - [DAX Measures](#dax-measures)
 - [Getting Started](#getting-started)
 - [Folder Structure](#folder-structure)
-- [Contributing](#contributing)
-- [License](#license)
 
 ---
 
@@ -165,9 +163,7 @@ CF_age band =
 hr-analytics-dashboard/
 │
 ├── HR_Analytics_Dashboard.pbix   # Main Power BI report file
-├── data/
-│   └── HR Data.xlsx              # Source data (HR dataset)
-├── docs/
-│   └── dashboard overview.jpeg     # Screenshot of the dashboard
+├── HR Data.xlsx              # Source data (HR dataset)
+├── dashboard overview.jpeg     # Screenshot of the dashboard
 └── README.md                     # Project documentation (this file)
 ```
