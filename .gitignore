@@ -1,0 +1,25 @@
+# Power BI temp files
+*.pbix.bak
+*.pbix.tmp
+~$*.pbix
+
+# Excel temp files
+~$*.xlsx
+~$*.xls
+*.xlk
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/
+
+# Python (if any scripts added later)
+__pycache__/
+*.py[cod]
+*.env
+
+# Logs
+*.log
